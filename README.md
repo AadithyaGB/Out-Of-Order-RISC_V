@@ -337,7 +337,7 @@ Planned future enhancements include:
 
 # 👨‍💻 Author
 
-## Jishnu Madav
+## Aadithya GB
 
 B.Tech — National Institute of Technology Karnataka (NITK Surathkal)
 
